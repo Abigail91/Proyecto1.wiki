@@ -1,9 +1,9 @@
-### Proyecto I – TecFlix
-### Instituto Tecnológico de Costa Rica
-### Área de Ingeniería en Computadores
-### Algoritmos y Estructuras de Datos II (CE 2103)
-### Primer Semestre 2019
-### Valor 25%
+####  Proyecto I – TecFlix
+#### Instituto Tecnológico de Costa Rica
+#### Área de Ingeniería en Computadores
+#### Algoritmos y Estructuras de Datos II (CE 2103)
+#### Primer Semestre 2019
+####  Valor 25%
 
 
 **Objetivo General**
