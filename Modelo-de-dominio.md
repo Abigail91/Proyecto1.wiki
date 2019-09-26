@@ -1,1 +1,1 @@
-sdfg
+![Modelo de dominio](https://github.com/Abigail91/Proyecto1/blob/master/Modelo%20de%20dominio.png)
