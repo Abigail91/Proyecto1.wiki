@@ -1,1 +1,1 @@
-dfg
+![Distribución de historias de usuario por secuencia de uso y criticalidad, Minimal System Span](https://github.com/Abigail91/Proyecto1/blob/master/Distribuci%C3%B3n.png)
